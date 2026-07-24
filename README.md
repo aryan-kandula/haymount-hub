@@ -9,7 +9,7 @@ church's calendar. Every tile and event opens the real page on
 haymountumc.com in a new tab, so nothing is duplicated or "faked" —
 this is a front door, not a replacement.
 
-**Live demo (after deploying):** `https://aryan-kandula.github.io/haymount-hub/`
+**Live demo:** [Click Here for Haymount Hub Link](https://aryan-kandula.github.io/haymount-hub/)
 
 ---
 
