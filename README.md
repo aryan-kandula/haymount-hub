@@ -9,7 +9,7 @@ church's calendar. Every tile and event opens the real page on
 haymountumc.com in a new tab, so nothing is duplicated or "faked" —
 this is a front door, not a replacement.
 
-**Live demo (after deploying):** `https://<your-username>.github.io/haymount-hub/`
+**Live demo (after deploying):** `https://aryan-kandula.github.io/haymount-hub/`
 
 ---
 
@@ -50,13 +50,13 @@ it keeps working even if the church redesigns their Tithely site later.
    git add .
    git commit -m "Initial commit: Haymount Hub"
    git branch -M main
-   git remote add origin https://github.com/<your-username>/haymount-hub.git
+   git remote add origin https://github.com/aryan-kandula/haymount-hub.git
    git push -u origin main
    ```
 3. In the repo, go to **Settings → Pages**, set **Source** to
    `Deploy from a branch`, branch `main`, folder `/ (root)`. Save.
 4. Your site will be live in a minute or two at
-   `https://<your-username>.github.io/haymount-hub/`.
+   `https://aryan-kandula.github.io/haymount-hub/`.
 5. Go to the **Actions** tab and manually run **Update Events** once
    (it also runs automatically every day) so `data/events.json` is
    fresh from day one.
