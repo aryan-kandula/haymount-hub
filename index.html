@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Haymount Hub — A Beacon of Hope</title>
+<meta name="description" content="A simple, fast way to reach everything at Haymount United Methodist Church — giving, events, sermons, and more.">
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1B2A4A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Haymount">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="beacon-glow" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <img src="assets/beacon-mark.svg" alt="" class="hero-mark" aria-hidden="true">
+    <p class="eyebrow">Haymount United Methodist Church</p>
+    <h1>A Beacon <span class="hero-of">of</span> Hope</h1>
+    <p class="hero-tagline">Faith in Action, People in Community.</p>
+
+    <blockquote id="verse" class="verse-card">
+      <p class="verse-text">Loading a word for today…</p>
+      <cite class="verse-ref"></cite>
+    </blockquote>
+
+    <a class="hero-cta" href="https://www.youtube.com/@HaymountUMC/streams" target="_blank" rel="noopener">
+      Join us live <span aria-hidden="true">↗</span>
+    </a>
+
+    <a href="#links-heading" class="scroll-cue" aria-label="Scroll down to see all links">
+      <span>Everything's below</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <section class="section" aria-labelledby="links-heading">
+    <div class="section-head">
+      <h2 id="links-heading">Where do you want to go?</h2>
+      <p class="section-sub">Tap a tile to jump straight there. Most open the real page on haymountumc.com in a new tab — just close it or hit back to return here.</p>
+    </div>
+
+    <div class="tile-grid" id="tile-grid"><!-- tiles injected by js/tiles.js --></div>
+  </section>
+
+  <section class="section section-events" aria-labelledby="events-heading">
+    <div class="section-head">
+      <h2 id="events-heading">Upcoming Events</h2>
+      <p class="section-sub">Mark your calendar. Tap any card for the full details.</p>
+    </div>
+
+    <div id="events-list" class="events-list" aria-live="polite">
+      <p class="events-status">Gathering the latest events…</p>
+    </div>
+
+    <a class="see-all-link" href="https://www.haymountumc.com/events" target="_blank" rel="noopener">
+      See the full calendar ↗
+    </a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p class="footer-verse">“Faith in Action, People in Community.”</p>
+  <div class="footer-grid">
+    <div>
+      <h3>Visit</h3>
+      <p>1700 Fort Bragg Road<br>Fayetteville, NC 28303</p>
+      <a href="https://www.google.ca/maps?q=Haymount%20United%20Methodist%20Church" target="_blank" rel="noopener">Get directions ↗</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p><a href="tel:1-910-484-0181">910-484-0181</a><br>
+      <a href="mailto:office@haymountumc.com">office@haymountumc.com</a></p>
+    </div>
+    <div>
+      <h3>Office Hours</h3>
+      <p>Mon–Thu 9AM–5PM<br>Fri 9AM–1PM</p>
+    </div>
+    <div>
+      <h3>Follow</h3>
+      <p>
+        <a href="https://www.facebook.com/HaymountUMC/" target="_blank" rel="noopener">Facebook ↗</a><br>
+        <a href="https://www.youtube.com/@HaymountUMC" target="_blank" rel="noopener">YouTube ↗</a>
+      </p>
+    </div>
+  </div>
+  <p class="footer-fine">
+    This hub is an unofficial quick-access companion built by a church member and links out to the
+    official site, <a href="https://www.haymountumc.com/" target="_blank" rel="noopener">haymountumc.com</a>,
+    for everything else.
+  </p>
+</footer>
+
+<nav class="quick-bar" aria-label="Quick actions">
+  <a href="give.html">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12v10H4V12M2 7h20v5H2zM12 22V7M12 7c-1.5-4-6-4-6-1.5S8.5 7 12 7Zm0 0c1.5-4 6-4 6-1.5S15.5 7 12 7Z"/></svg>
+    <span>Give</span>
+  </a>
+  <a href="https://www.haymountumc.com/events" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+    <span>Events</span>
+  </a>
+  <a href="https://www.youtube.com/@HaymountUMC/streams" target="_blank" rel="noopener" class="quick-bar-highlight">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M4.9 4.9a10 10 0 0 0 0 14.1M19.1 4.9a10 10 0 0 1 0 14.1M8 8a5 5 0 0 0 0 8M16 8a5 5 0 0 1 0 8"/></svg>
+    <span>Live</span>
+  </a>
+  <a href="https://www.haymountumc.com/media" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4V8Z"/></svg>
+    <span>Sermons</span>
+  </a>
+</nav>
+
+<script src="js/tiles.js"></script>
+<script src="js/verse.js"></script>
+<script src="js/events.js"></script>
+</body>
+</html>

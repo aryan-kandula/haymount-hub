@@ -1,0 +1,15 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="14" fill="#1B2A4A"/>
+  <g fill="none" stroke="#C9A54D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 4v5" opacity="0.85"/>
+    <path d="M21 8l3 4.5" opacity="0.7"/>
+    <path d="M43 8l-3 4.5" opacity="0.7"/>
+    <path d="M15 16l4.5 3" opacity="0.5"/>
+    <path d="M49 16l-4.5 3" opacity="0.5"/>
+    <rect x="26" y="15" width="12" height="14" rx="3"/>
+    <path d="M29.5 29v3.5M34.5 29v3.5" opacity="0.8"/>
+    <path d="M32 33v18"/>
+    <path d="M23 57h18"/>
+    <path d="M25.5 57l6.5-6.5 6.5 6.5"/>
+  </g>
+</svg>

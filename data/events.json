@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-07-24T03:56:47.314Z",
+  "source": "https://www.haymountumc.com/events.ics",
+  "events": [
+    {
+      "id": "6-314070@haymountumc.com",
+      "title": "Contemporary Worship Service",
+      "start": "2026-07-26T16:00:00.000Z",
+      "end": "2026-07-26T17:00:00.000Z",
+      "location": "New Life Center",
+      "description": "Join us for our Contemporary Worship Service located in our New Life Center!  Our praise band will lead us in worship during this more casual service filled with fellowship and contemporary music.",
+      "url": "https://www.haymountumc.com/events/contemporary-worship-service/2026-07-26",
+      "image": "https://dq5pwpg1q8ru0.cloudfront.net/2026/05/01/13/36/49/a9496246-4b13-4edb-906d-253c6275d3c4/IMG_0214.JPG",
+      "recurring": false
+    },
+    {
+      "id": "5-314053@haymountumc.com",
+      "title": "Sunday Worship",
+      "start": "2026-07-26T17:00:00.000Z",
+      "end": "2026-07-26T18:00:00.000Z",
+      "location": "",
+      "description": "Sunday Worship",
+      "url": "https://www.haymountumc.com/events/sunday-worship/2026-07-26",
+      "image": null,
+      "recurring": false
+    },
+    {
+      "id": "15-314149@haymountumc.com",
+      "title": "Youth Drama Camp",
+      "start": "2026-08-10T16:00:00.000Z",
+      "end": "2026-08-14T21:00:00.000Z",
+      "location": "",
+      "description": "If you are a youth from 7th grade to 12th grade we are inviting you to join us for our first annual Youth Drama Camp on August 10-14 from 9am –2pm!  This week will be filled with creativity, and practices to hone your cr",
+      "url": "https://www.haymountumc.com/events/youth-drama-camp/2026-08-10",
+      "image": "https://dq5pwpg1q8ru0.cloudfront.net/2026/05/01/14/14/15/77075848-dc7b-4ba9-8dd3-2fc79a23244e/Youth-Drama-Camp.png",
+      "recurring": false
+    },
+    {
+      "id": "18-314155@haymountumc.com",
+      "title": "Aloha Summer",
+      "start": "2026-08-22T23:00:00.000Z",
+      "end": "2026-08-23T02:00:00.000Z",
+      "location": "HUMC Back Lawn",
+      "description": "All of our HUMC community is invited to bid farewell to Summer 2026 on August 23 from 4-7 PM on our back lawn. We will have water games, lawn games, fun activities and cool treats for all to enjoy! No need to RSVP, just ",
+      "url": "https://www.haymountumc.com/events/aloha-summer/2026-08-22",
+      "image": "https://dq5pwpg1q8ru0.cloudfront.net/2026/06/26/16/30/53/4893199f-e1a1-44dc-a68d-96f9d657a680/Aloha-Summer-2026.png",
+      "recurring": false
+    },
+    {
+      "id": "19-314156@haymountumc.com",
+      "title": "Rally Day",
+      "start": "2026-08-23T16:00:00.000Z",
+      "end": "2026-08-23T19:00:00.000Z",
+      "location": "",
+      "description": "Join us for Rally Day on Sunday, August 23, as we celebrate our children, youth, and educators as they get ready to start a new school year! During both our 9AM and 11AM services we will be blessing backpacks for our lit",
+      "url": "https://www.haymountumc.com/events/rally-day/2026-08-23",
+      "image": "https://dq5pwpg1q8ru0.cloudfront.net/2026/07/14/14/49/13/8f1d0d2a-e2cf-49b2-8702-d07b85d04359/Join-us-for-4.png",
+      "recurring": false
+    }
+  ]
+}

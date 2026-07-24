@@ -1,0 +1,14 @@
+{
+  "name": "Haymount Hub — A Beacon of Hope",
+  "short_name": "Haymount",
+  "description": "Quick access to Haymount UMC: giving, events, sermons, and more.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FAF6ED",
+  "theme_color": "#1B2A4A",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
