@@ -9,7 +9,7 @@ church's calendar. Every tile and event opens the real page on
 haymountumc.com in a new tab, so nothing is duplicated or "faked" —
 this is a front door, not a replacement.
 
-**Live demo:** [Click Here for Haymount Hub Link](https://aryan-kandula.github.io/haymount-hub/)
+**Live demo (after deploying):** `https://<your-username>.github.io/haymount-hub/`
 
 ---
 
@@ -22,6 +22,15 @@ this is a front door, not a replacement.
   full-screen, no browser bar. There's also a thumb-reachable quick-action
   bar pinned to the bottom of the screen on phones (Give / Events / Live /
   Sermons) so the most-used actions are always one tap away.
+- **App-shell feel** — a slim top bar (`js/app.js`) fades in as you scroll,
+  with quick access back to the top and to Give, plus gentle scroll-reveal
+  animations on tiles/events/give-cards and a subtle "beacon" glow/twinkle.
+  Everything respects `prefers-reduced-motion` and degrades gracefully if
+  JavaScript fails to load (content stays visible either way).
+- **Built for real-world phones** — layout breakpoints are defined in `em`
+  units, not `px`, so the mobile layout kicks in appropriately even for
+  people who've turned up their device's text size, not just narrow
+  screens. Pinch-zoom is never disabled.
 - **`data/events.json`** — a small file with the next several upcoming
   events (title, date, time, location, short description, link). The
   page fetches this file and renders event cards.
@@ -50,13 +59,13 @@ it keeps working even if the church redesigns their Tithely site later.
    git add .
    git commit -m "Initial commit: Haymount Hub"
    git branch -M main
-   git remote add origin https://github.com/aryan-kandula/haymount-hub.git
+   git remote add origin https://github.com/<your-username>/haymount-hub.git
    git push -u origin main
    ```
 3. In the repo, go to **Settings → Pages**, set **Source** to
    `Deploy from a branch`, branch `main`, folder `/ (root)`. Save.
 4. Your site will be live in a minute or two at
-   `https://aryan-kandula.github.io/haymount-hub/`.
+   `https://<your-username>.github.io/haymount-hub/`.
 5. Go to the **Actions** tab and manually run **Update Events** once
    (it also runs automatically every day) so `data/events.json` is
    fresh from day one.

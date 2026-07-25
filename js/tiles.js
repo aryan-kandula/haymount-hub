@@ -112,7 +112,7 @@ function renderTiles() {
       ? `In this app <span aria-hidden="true">→</span>`
       : `Opens on haymountumc.com <span aria-hidden="true">↗</span>`;
     return `
-    <a class="tile" style="--tile-accent:${t.accent}" href="${t.url}" ${target}>
+    <a class="tile reveal-init" style="--tile-accent:${t.accent}" href="${t.url}" ${target}>
       <svg class="tile-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         ${ICONS[t.icon] || ICONS.info}
       </svg>
@@ -122,6 +122,10 @@ function renderTiles() {
     </a>
   `;
   }).join("");
+
+  if (window.HubApp) {
+    window.HubApp.reveal(grid.querySelectorAll(".tile"), { stagger: 55 });
+  }
 }
 
 renderTiles();

@@ -11,3 +11,7 @@ document.querySelectorAll(".give-copy-btn").forEach((btn) => {
     setTimeout(() => { btn.textContent = original; }, 2000);
   });
 });
+
+if (window.HubApp) {
+  window.HubApp.reveal(document.querySelectorAll(".give-primary, .give-card"), { stagger: 70 });
+}

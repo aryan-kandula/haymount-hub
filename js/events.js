@@ -44,7 +44,7 @@ function eventCardHtml(ev) {
   const when = formatWhen(ev.start, ev.end);
   const locationLine = ev.location ? ` · ${ev.location}` : "";
   return `
-    <a class="event-card" href="${ev.url}" target="_blank" rel="noopener">
+    <a class="event-card reveal-init" href="${ev.url}" target="_blank" rel="noopener">
       <div class="event-date"><span class="day">${day}</span><span class="month">${month}</span></div>
       <div class="event-body">
         ${ev.recurring ? '<span class="event-badge">Weekly</span>' : ""}
@@ -57,8 +57,23 @@ function eventCardHtml(ev) {
   `;
 }
 
+function skeletonHtml() {
+  const card = `
+    <div class="event-skeleton" aria-hidden="true">
+      <div class="skeleton-block"></div>
+      <div class="skeleton-lines">
+        <div class="skeleton-block"></div>
+        <div class="skeleton-block"></div>
+        <div class="skeleton-block"></div>
+      </div>
+    </div>`;
+  return card.repeat(3);
+}
+
 async function loadEvents() {
   const list = document.getElementById("events-list");
+  list.innerHTML = skeletonHtml();
+
   try {
     const res = await fetch("data/events.json", { cache: "no-store" });
     if (!res.ok) throw new Error(`Status ${res.status}`);
@@ -70,6 +85,9 @@ async function loadEvents() {
       return;
     }
     list.innerHTML = events.map(eventCardHtml).join("");
+    if (window.HubApp) {
+      window.HubApp.reveal(list.querySelectorAll(".event-card"), { stagger: 60 });
+    }
   } catch (err) {
     console.error("Could not load events.json:", err);
     list.innerHTML = `<p class="events-status">Couldn't load events right now — see the full calendar below.</p>`;

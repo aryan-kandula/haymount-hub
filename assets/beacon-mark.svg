@@ -1,16 +1,12 @@
 <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#C9A54D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-  <!-- light rays -->
-  <path d="M32 2v6" opacity="0.85"/>
-  <path d="M20 6l3.5 5" opacity="0.7"/>
-  <path d="M44 6l-3.5 5" opacity="0.7"/>
-  <path d="M13 15l5 3.5" opacity="0.5"/>
-  <path d="M51 15l-5 3.5" opacity="0.5"/>
-  <!-- lantern -->
-  <rect x="25" y="14" width="14" height="16" rx="3"/>
-  <path d="M29 30v4M35 30v4" opacity="0.8"/>
-  <!-- pole -->
-  <path d="M32 34v20"/>
-  <!-- base -->
+  <path d="M32 2v4" opacity="0.85"/>
+  <path d="M21 6l3 3.5" opacity="0.7"/>
+  <path d="M43 6l-3 3.5" opacity="0.7"/>
+  <path d="M15 14l4.5 2.5" opacity="0.5"/>
+  <path d="M49 14l-4.5 2.5" opacity="0.5"/>
+  <path d="M32 8v20"/>
+  <path d="M25 15h14"/>
+  <path d="M32 28v26"/>
   <path d="M22 61h20"/>
   <path d="M25 61l7-7 7 7"/>
 </svg>
